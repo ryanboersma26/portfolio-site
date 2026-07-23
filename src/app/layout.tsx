@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist_Mono, Cabin } from "next/font/google";
+import Sidebar from "@/components/Sidebar";
+import TopNav from "@/components/TopNav";
 import "./globals.css";
 
 const geistMono = Geist_Mono({
@@ -28,7 +30,13 @@ export default function RootLayout({
       lang="en"
       className={`${geistMono.variable} ${cabin.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col md:flex">
+        <TopNav />
+        <div className="flex flex-1">
+          <Sidebar />
+          {children}
+        </div>
+      </body>
     </html>
   );
 }
