@@ -58,6 +58,61 @@ export default async function ProjectPage({
           ))}
         </div>
 
+        {/* Multi-report breakdown */}
+        {project.parts && project.parts.length > 0 && (
+          <div className="mt-14 flex flex-col gap-12">
+            {project.parts.map((part) => (
+              <section
+                key={part.title}
+                className="border-t border-[var(--border)] pt-8"
+              >
+                <p className="font-mono text-xs uppercase tracking-widest text-[var(--accent)]">
+                  {part.label}
+                </p>
+                <h2 className="mt-3 text-xl font-bold tracking-tight">
+                  {part.title}
+                </h2>
+                <p className="mt-2 italic leading-relaxed text-[var(--muted)]">
+                  {part.tagline}
+                </p>
+
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {part.methods.map((method) => (
+                    <span
+                      key={method}
+                      className="rounded-full border border-[var(--border)] px-2.5 py-0.5 font-mono text-xs text-[var(--muted)]"
+                    >
+                      {method}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="mt-6 flex flex-col gap-4">
+                  {part.description.map((paragraph, i) => (
+                    <p
+                      key={i}
+                      className="leading-relaxed text-[var(--foreground)]"
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+
+                {part.link && (
+                  <a
+                    href={part.link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-6 inline-flex text-sm font-medium text-[var(--accent)] underline underline-offset-4"
+                  >
+                    {part.link.label} ↗
+                  </a>
+                )}
+              </section>
+            ))}
+          </div>
+        )}
+
         {project.links && project.links.length > 0 && (
           <div className="mt-8 flex flex-wrap gap-5 border-t border-[var(--border)] pt-6">
             {project.links.map((link) => (
