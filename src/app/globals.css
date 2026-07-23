@@ -1,12 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fafafa;
+  --background: #f3f4f6;
   --foreground: #16181d;
-  --accent: #4f46e5;
+  --accent: #1e3a5f;
   --muted: #6b7280;
-  --border: #e5e7eb;
+  --border: #e0e2e6;
   --surface: #ffffff;
+  --font-heading: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-body: var(--font-cabin), "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 @theme inline {
@@ -16,32 +18,45 @@
   --color-muted: var(--muted);
   --color-border: var(--border);
   --color-surface: var(--surface);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-body);
   --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0c;
     --foreground: #ededf0;
-    --accent: #818cf8;
+    --accent: #8fb2dd;
     --muted: #9ca3af;
     --border: #232329;
     --surface: #131316;
   }
 }
 
-* {
-  scroll-behavior: smooth;
-}
+@layer base {
+  * {
+    scroll-behavior: smooth;
+  }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
-}
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body), Arial, Helvetica, sans-serif;
+  }
 
-::selection {
-  background: var(--accent);
-  color: white;
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: white;
+  }
 }

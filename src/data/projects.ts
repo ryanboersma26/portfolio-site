@@ -21,7 +21,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "example-project-one",
-    title: "Example Project One",
+    title: "TDEC",
     summary:
       "One or two sentences describing the problem you solved and the impact it had.",
     tools: ["Excel", "SQL", "Python"],
