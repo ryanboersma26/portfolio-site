@@ -8,7 +8,7 @@ export default function Sidebar() {
         <div>
           <h1 className="text-2xl font-bold font-heading">Ryan Boersma</h1>
           <p className="mt-2 text-sm text-[var(--muted)]">Business Analyst</p>
-          <p className="text-sm text-[var(--muted)]">Vanderbilt University</p>
+          <p className="mt-4 text-sm text-[var(--muted)]">Vanderbilt University</p>
           <p className="mt-3 text-xs text-[var(--muted)] leading-relaxed space-y-1">
             <div>B.S. Engineering Science & Economics</div>
             <div>Data Science Minor</div>
