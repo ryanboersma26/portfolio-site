@@ -23,6 +23,7 @@ export type Project = {
   summary: string;
   tools: string[];
   year?: string;
+  tagline?: string; // one-line italic hook shown under the title on the detail page
   description: string[];
   parts?: ProjectPart[]; // optional multi-report breakdown
   links?: ProjectLink[];
@@ -39,17 +40,17 @@ export const projects: Project[] = [
     title: "Inflation as a Threat to Eurozone Stability",
     summary:
       "An econometric study of whether uneven post-COVID inflation across Eurozone countries exposed structural weaknesses in Europe’s shared monetary system.",
-    tools: ["Econometrics", "Python", "OLS"],
+    tools: ["Python", "Econometrics", "OLS Regression"],
     year: "2025",
+    tagline:
+      "Did uneven post-COVID inflation expose structural cracks in Europe's shared monetary system?",
     description: [
+      "I conducted this independent research project for a European Monetary Integration course while studying abroad in Prague, examining whether uneven inflation across Eurozone countries could threaten the stability of the shared monetary system during the post-COVID recovery. Because the European Central Bank sets one monetary policy for every member state, persistent inflation differences between countries strain the union — a tension at the heart of Optimal Currency Area theory.",
 
-  "I conducted this independent research project for a European Monetary Integration course while studying abroad in Prague, examining whether uneven inflation across Eurozone countries could threaten the stability of the shared monetary system.",
+      "Using 2021 data from Eurostat, the OECD, and the World Bank, I built a cross-sectional OLS regression across 18 Eurozone countries, modeling each country's inflation differential from the euro-area average against a set of structural and cyclical factors: labor productivity, unit labor cost growth, energy import dependency, government expenditure, log debt-to-GDP, and a North–South regional indicator. I dropped GDP per capita and unemployment after their VIF values flagged severe multicollinearity.",
 
-  "Using 2021 data from Eurostat, the OECD, and the World Bank, I built a cross-sectional OLS regression model to test how structural and cyclical factors—including labor costs, productivity, energy dependence, government spending, public debt, and regional differences—related to inflation differentials.",
-
-  "The analysis found that public debt was the strongest predictor in the model and highlighted the difficulty of applying a single monetary policy across economically divergent countries, particularly during the uneven post-COVID recovery."
-
-],
+      "The model explained about 63% of the variation in inflation differentials (adjusted R² = 0.42) and was significant at the 10% level. Debt-to-GDP emerged as the strongest and only significant predictor — higher-debt countries showed smaller inflation differentials, a relationship that held on its own at the 5% level. Most other factors pointed in the directions the literature predicts but fell short of significance in the small 18-country sample, underscoring how difficult a single monetary policy is to apply across economically divergent economies.",
+    ],
     links: [
       { label: "View My Project", href: "/Inflation as a Threat to Eurozone Stability.pdf" },
     ],

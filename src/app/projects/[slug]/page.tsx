@@ -39,6 +39,12 @@ export default async function ProjectPage({
           )}
         </div>
 
+        {project.tagline && (
+          <p className="mt-2 italic leading-relaxed text-[var(--muted)]">
+            {project.tagline}
+          </p>
+        )}
+
         <div className="mt-4 flex flex-wrap gap-2">
           {project.tools.map((tool) => (
             <span
