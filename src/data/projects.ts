@@ -21,18 +21,22 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "example-project-one",
-    title: "TDEC",
+    title: "Inflation as a Threat to Eurozone Stability",
     summary:
-      "One or two sentences describing the problem you solved and the impact it had.",
-    tools: ["Excel", "SQL", "Python"],
+      "An econometric study of whether uneven post-COVID inflation across Eurozone countries exposed structural weaknesses in Europe’s shared monetary system.",
+    tools: ["Econometrics", "Python", "OLS"],
     year: "2025",
     description: [
-      "Replace this with a short paragraph on the context: what team or business problem you were working on.",
-      "Add a paragraph on your approach and what you built — dashboards, models, process changes, etc.",
-      "Close with the outcome: time saved, revenue impact, accuracy improved, decisions enabled.",
-    ],
+
+  "I conducted this independent research project for a European Monetary Integration course while studying abroad in Prague, examining whether uneven inflation across Eurozone countries could threaten the stability of the shared monetary system.",
+
+  "Using 2021 data from Eurostat, the OECD, and the World Bank, I built a cross-sectional OLS regression model to test how structural and cyclical factors—including labor costs, productivity, energy dependence, government spending, public debt, and regional differences—related to inflation differentials.",
+
+  "The analysis found that public debt was the strongest predictor in the model and highlighted the difficulty of applying a single monetary policy across economically divergent countries, particularly during the uneven post-COVID recovery."
+
+],
     links: [
-      { label: "GitHub", href: "https://github.com/ryanboersma26" },
+      { label: "View My Project", href: "/Inflation as a Threat to Eurozone Stability.pdf" },
     ],
   },
   {
